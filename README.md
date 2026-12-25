@@ -4,7 +4,7 @@
 ---
 
 ## 👨‍💻 About Me
-A dedicated **Computer Engineering student** with a strong interest in building efficient and reliable software system, whose current focus is on **Python** & **Its Ecosystem**, with hands-on practice through projects(modular) and problem-solving.  
+A dedicated **Computer Engineering student** with a strong interest in building efficient and reliable software systems. I am currently working with **Python, data engineering, and machine learning workflows**, refining structured learning projects and practicing ETL pipelines that extract, transform, and load data into databases.
 
 ---
 ---
@@ -55,9 +55,9 @@ A dedicated **Computer Engineering student** with a strong interest in building 
 
 ---
 ## 📊 GitHub Overview
-- 📌 Actively learning **Advanced programming concepts, problem solving & Python's Ecosystem**
-- 🧠 Focused on **core CS fundamentals**
-- 🚀 Building academic and practical projects consistently
+- 📌 Currently building **ETL pipelines and data engineering projects** using Python and databases
+- 🧠 Practicing **data science, machine learning, and descriptive statistics**
+- 🚀 Organizing hands-on learning projects and improving core computer engineering fundamentals
 ---
 
 🎯 **Career Objective:**  
