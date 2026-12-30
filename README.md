@@ -2,7 +2,6 @@
 <p align="center"><em>📈 Focused on Continuous Learning and Practical Growth</em></p>
 
 ---
-
 ## 👨‍💻 About Me
 A dedicated **Computer Engineering student** with a strong interest in building efficient and reliable software systems. I am currently working with **Python, data engineering, and machine learning workflows**, refining structured learning projects and practicing ETL pipelines that extract, transform, and load data into databases.
 
